@@ -26,11 +26,11 @@ const LeaderShipTeam = () => {
         },
         {
             id: 3,
-            name: "Abhinay Agarwal",
+            name: "Chetan Khosla",
             position: "Business Head (BH)",
-            image: "https://s3.ap-south-1.amazonaws.com/prepseed/prod/ldoc/media/Screenshot 2025-07-09 at 4.46.34 PM.png",
-            description: "Experienced Banking Professional with 15+ Years in SME, FX & Trade Sales with focus in Business Development & Team Management.",
-            expertise: ["Business Development", "Team Management", "SME Banking", "FX & Trade Sales", "Sales Management"]
+            image: "/Images/Team/chetan-khosla.webp",
+            description: "Chetan Khosla is an MBA with over 20 years of experience in the Indian Financial sector. A seasoned banker and specialist in the SME and Emerging Corporate segments, he has consistently bridged the gap between complex financial needs and strategic business growth. Most recently, Chetan served as Circle Head for Axis Bank in Mumbai, where he steered one of the bank’s most vital regions. His deep institutional knowledge is further anchored by successful leadership tenures at ICICI Bank and Yes Bank, making him a veteran of India’s premier private banking institutions. A seasoned leader of large-scale profit centers, Chetan is recognized for his ability to execute aggressive sales strategies while maintaining a rigorous focus on risk, governance, and regulatory compliance. He has a proven track record in portfolio management and is adept at building high-performing, cross-functional teams.",
+            expertise: ["Business Development", "Team Management", "SME Banking", "Portfolio Management", "Risk & Compliance"]
         }
     ];
 
