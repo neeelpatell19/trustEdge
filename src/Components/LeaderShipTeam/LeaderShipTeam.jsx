@@ -1,6 +1,42 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import "./LeaderShipTeam.css";
 import { Row, Col } from "antd";
+
+const MemberDescription = ({ text }) => {
+    const ref = useRef(null);
+    const [expanded, setExpanded] = useState(false);
+    const [isClamped, setIsClamped] = useState(false);
+
+    useEffect(() => {
+        const check = () => {
+            const el = ref.current;
+            if (el && !expanded) setIsClamped(el.scrollHeight > el.clientHeight + 1);
+        };
+        check();
+        window.addEventListener("resize", check);
+        return () => window.removeEventListener("resize", check);
+    }, [text, expanded]);
+
+    return (
+        <>
+            <p
+                ref={ref}
+                className={`member-description ${expanded ? "" : "member-description-clamped"}`}
+            >
+                {text}
+            </p>
+            {(isClamped || expanded) && (
+                <button
+                    type="button"
+                    className="view-more-btn"
+                    onClick={() => setExpanded(!expanded)}
+                >
+                    {expanded ? "View less" : "View more"}
+                </button>
+            )}
+        </>
+    );
+};
 
 const LeaderShipTeam = () => {
     useEffect(() => {
@@ -69,7 +105,7 @@ const LeaderShipTeam = () => {
                                     <div className="member-info">
                                         <h3 className="member-name">{member.name}</h3>
                                         <p className="member-position">{member.position}</p>
-                                        <p className="member-description">{member.description}</p>
+                                        <MemberDescription text={member.description} />
 
                                         {/* <div className="member-expertise">
                                             <h4>Key Expertise:</h4>

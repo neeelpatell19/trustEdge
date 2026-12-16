@@ -108,6 +108,29 @@
     font-size: 0.95rem;
 }
 
+.member-description-clamped {
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.view-more-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    color: var(--color--primary, #1677ff);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.view-more-btn:hover {
+    text-decoration: underline;
+}
+
 .member-expertise h4 {
     color: var(--color--heading);
     font-size: 1rem;
